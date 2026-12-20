@@ -1,0 +1,56 @@
+{
+  "snowy_weather_2.configuration.title": "Configuración de Snowy Weather 2",
+
+  "snowy_weather_2.configuration.section.weather": "Clima",
+  "snowy_weather_2.configuration.section.gameplay": "Jugabilidad",
+  "snowy_weather_2.configuration.subsection.snow": "Nieve",
+  "snowy_weather_2.configuration.subsection.ice": "Hielo",
+
+  "snowy_weather_2.configuration.snowLayers": "Capas de nieve",
+  "snowy_weather_2.configuration.snowLayers.tooltip": "Cantidad máxima de capas de nieve (0-8). 0 significa que la nieve no se acumula en absoluto. Se aplica mediante la regla de juego max_snow_accumulation_height de vanilla.",
+
+  "snowy_weather_2.configuration.snowBlocks": "Bloques de nieve",
+  "snowy_weather_2.configuration.snowBlocks.tooltip": "Cuando un montón de nieve alcanza 8 capas, se reemplaza por un bloque sólido de nieve, de modo que con el tiempo se forma un manto profundo. Solo tiene efecto con las capas de nieve ajustadas a 8.",
+
+  "snowy_weather_2.configuration.accumulationSpeed": "Acumulación",
+  "snowy_weather_2.configuration.accumulationSpeed.tooltip": "Qué rápido se acumula la nieve: Lento (ritmo de vanilla), Medio (x2), Rápido (x4).",
+  "snowy_weather_2.configuration.accumulationSpeed.slow": "Lento",
+  "snowy_weather_2.configuration.accumulationSpeed.medium": "Medio",
+  "snowy_weather_2.configuration.accumulationSpeed.fast": "Rápido",
+
+  "snowy_weather_2.configuration.snowyVegetation": "Vegetación nevada",
+  "snowy_weather_2.configuration.snowyVegetation.tooltip": "Dar a la vegetación un aspecto blanco escarchado: los bloques de césped, las hojas, el pasto, los helechos, los arbustos y las hojas caídas parecen cubiertas de escarcha. Si está desactivado, las plantas conservan sus colores habituales.",
+
+  "snowy_weather_2.configuration.temperatureAdjustment": "Temperatura",
+  "snowy_weather_2.configuration.temperatureAdjustment.tooltip": "Temperatura máxima de los biomas nevados (-2.0 a 0.14). Los biomas de #snowy_weather_2:support_biome_in_snow más cálidos que este valor se enfrían hasta él, para que siempre caiga nieve en lugar de lluvia y el agua abierta se congele. Requiere reiniciar el mundo para aplicarse.",
+
+  "snowy_weather_2.configuration.snowyMobVariants": "Entidades invernales",
+  "snowy_weather_2.configuration.snowyMobVariants.tooltip": "Mantener en el Mundo Superior solo las variantes invernales de las criaturas: vacas, cerdos y gallinas aparecen en su variante fría, los esqueletos como errantes y los zombis normales como Frostbite. Solo se convierten las criaturas recién aparecidas; las existentes conservan su aspecto.",
+
+  "snowy_weather_2.configuration.freezeWater": "Congelar agua",
+  "snowy_weather_2.configuration.freezeWater.tooltip": "Permitir que la superficie del agua abierta se congele en hielo. Si está desactivado, el agua nunca se congela sola; el hielo ya existente permanece y el colocado por un jugador nunca se derrite de nuevo.",
+
+  "snowy_weather_2.configuration.freezeSpeed": "Velocidad de congelación",
+  "snowy_weather_2.configuration.freezeSpeed.tooltip": "Qué rápido se congela el agua abierta: Lento (ritmo de vanilla), Medio (x2), Rápido (x4). Solo tiene efecto con la congelación de agua activada.",
+  "snowy_weather_2.configuration.freezeSpeed.slow": "Lento",
+  "snowy_weather_2.configuration.freezeSpeed.medium": "Medio",
+  "snowy_weather_2.configuration.freezeSpeed.fast": "Rápido",
+
+  "snowy_weather_2.configuration.iceType": "Tipo de hielo",
+  "snowy_weather_2.configuration.iceType.tooltip": "En qué bloque se convierte la superficie del agua abierta al congelarse: Hielo normal, Hielo compacto o Hielo azul. Solo tiene efecto con la congelación de agua activada.",
+  "snowy_weather_2.configuration.iceType.normal": "Normal",
+  "snowy_weather_2.configuration.iceType.packed": "Compacto",
+  "snowy_weather_2.configuration.iceType.blue": "Azul",
+
+  "snowy_weather_2.configuration.thundersnow": "Tormenta",
+  "snowy_weather_2.configuration.thundersnow.tooltip": "Permitir tormentas durante el clima nevado: cielo más oscuro, truenos y relámpagos. Si está desactivado, la tormenta se desactiva por completo, el cielo permanece brillante y nunca aparece un rayo en el mundo.",
+
+  "snowy_weather_2.configuration.snowSlowdown": "Ralentización",
+  "snowy_weather_2.configuration.snowSlowdown.tooltip": "Ralentizar al jugador mientras está dentro de una capa de nieve. Desactivado de forma predeterminada; la intensidad y la profundidad de nieve requerida se ajustan con las dos configuraciones siguientes.",
+
+  "snowy_weather_2.configuration.snowSlowdownStrength": "Intensidad",
+  "snowy_weather_2.configuration.snowSlowdownStrength.tooltip": "Cuánto se ralentiza el jugador al estar de pie en una capa de nieve (0.0 a 1.0), como fracción de la velocidad de movimiento: 0.3 significa un 30% más lento.",
+
+  "snowy_weather_2.configuration.snowSlowdownMinLayers": "Profundidad de nieve",
+  "snowy_weather_2.configuration.snowSlowdownMinLayers.tooltip": "Cantidad mínima de capas de nieve (1-8) bajo el jugador antes de que se aplique la ralentización: 1 cuenta cada capa, 4 solo ralentizan los montones de media altura y más profundos."
+}

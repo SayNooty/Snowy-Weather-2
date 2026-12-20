@@ -1,0 +1,56 @@
+{
+  "snowy_weather_2.configuration.title": "Snowy Weather 2 Einstellungen",
+
+  "snowy_weather_2.configuration.section.weather": "Wetter",
+  "snowy_weather_2.configuration.section.gameplay": "Spielmechanik",
+  "snowy_weather_2.configuration.subsection.snow": "Schnee",
+  "snowy_weather_2.configuration.subsection.ice": "Eis",
+
+  "snowy_weather_2.configuration.snowLayers": "Schneeschichten",
+  "snowy_weather_2.configuration.snowLayers.tooltip": "Maximale Anzahl an Schneeschichten (0-8). 0 bedeutet, dass sich gar kein Schnee ansammelt. Wird über die vanilla-Spielregel max_snow_accumulation_height umgesetzt.",
+
+  "snowy_weather_2.configuration.snowBlocks": "Schneeblöcke",
+  "snowy_weather_2.configuration.snowBlocks.tooltip": "Wenn ein Schneehaufen 8 Schichten erreicht, wird er durch einen massiven Schneeblock ersetzt, sodass sich mit der Zeit eine tiefe Schneedecke bildet. Wirkt nur, wenn die Schneeschichten auf 8 stehen.",
+
+  "snowy_weather_2.configuration.accumulationSpeed": "Akkumulation",
+  "snowy_weather_2.configuration.accumulationSpeed.tooltip": "Wie schnell sich Schnee ansammelt: Langsam (vanilla-Tempo), Mittel (x2), Schnell (x4).",
+  "snowy_weather_2.configuration.accumulationSpeed.slow": "Langsam",
+  "snowy_weather_2.configuration.accumulationSpeed.medium": "Mittel",
+  "snowy_weather_2.configuration.accumulationSpeed.fast": "Schnell",
+
+  "snowy_weather_2.configuration.snowyVegetation": "Verschneite Vegetation",
+  "snowy_weather_2.configuration.snowyVegetation.tooltip": "Der Vegetation ein bereiftes, weißes Aussehen geben: Grasblöcke, Blätter, Gras, Farnen, Sträucher und gefallene Blätter wirken bereift. Deaktiviert behalten die Pflanzen ihre üblichen Farben.",
+
+  "snowy_weather_2.configuration.temperatureAdjustment": "Temperatur",
+  "snowy_weather_2.configuration.temperatureAdjustment.tooltip": "Maximale Temperatur verschneiter Biome (-2.0 bis 0.14). Wärmere Biome aus #snowy_weather_2:support_biome_in_snow werden darauf abgekühlt, damit immer Schnee statt Regen fällt und offenes Wasser gefriert. Erfordert einen Neustart der Welt.",
+
+  "snowy_weather_2.configuration.snowyMobVariants": "Winterliche Entitäten",
+  "snowy_weather_2.configuration.snowyMobVariants.tooltip": "Der Oberwelt nur die winterlichen Varianten der Wesen lassen: Kühe, Schweine und Hühner erscheinen in ihrer Kaltvariante, Skelette als Streuner und gewöhnliche Zombies als Frostbite. Nur frisch erschienene Wesen werden umgewandelt; bestehende behalten ihr Aussehen.",
+
+  "snowy_weather_2.configuration.freezeWater": "Wasser einfrieren",
+  "snowy_weather_2.configuration.freezeWater.tooltip": "Die Oberfläche von offenem Wasser zu Eis gefrieren lassen. Deaktiviert friert Wasser von selbst nie ein; bereits vorhandenes Eis bleibt erhalten und von einem Spieler platziertes Eis schmilzt nie wieder.",
+
+  "snowy_weather_2.configuration.freezeSpeed": "Einfriergeschwindigkeit",
+  "snowy_weather_2.configuration.freezeSpeed.tooltip": "Wie schnell offenes Wasser gefriert: Langsam (vanilla-Tempo), Mittel (x2), Schnell (x4). Wirkt nur, wenn das Einfrieren von Wasser aktiviert ist.",
+  "snowy_weather_2.configuration.freezeSpeed.slow": "Langsam",
+  "snowy_weather_2.configuration.freezeSpeed.medium": "Mittel",
+  "snowy_weather_2.configuration.freezeSpeed.fast": "Schnell",
+
+  "snowy_weather_2.configuration.iceType": "Eistyp",
+  "snowy_weather_2.configuration.iceType.tooltip": "In welchen Block sich die Oberfläche von offenem Wasser beim Gefrieren verwandelt: Normales Eis, Verdichtetes Eis oder Blaues Eis. Wirkt nur, wenn das Einfrieren von Wasser aktiviert ist.",
+  "snowy_weather_2.configuration.iceType.normal": "Normal",
+  "snowy_weather_2.configuration.iceType.packed": "Verdichtet",
+  "snowy_weather_2.configuration.iceType.blue": "Blau",
+
+  "snowy_weather_2.configuration.thundersnow": "Gewitter",
+  "snowy_weather_2.configuration.thundersnow.tooltip": "Gewitter während des Schneewetters zulassen: dunklerer Himmel, Donner und Blitze. Deaktiviert wird das Gewitter komplett abgeschaltet, der Himmel bleibt hell und es erscheint nie ein Blitz in der Welt.",
+
+  "snowy_weather_2.configuration.snowSlowdown": "Verlangsamung",
+  "snowy_weather_2.configuration.snowSlowdown.tooltip": "Den Spieler verlangsamen, solange er in einer Schneeschicht steht. Standardmäßig deaktiviert; Stärke und erforderliche Schneetiefe werden mit den beiden folgenden Einstellungen angepasst.",
+
+  "snowy_weather_2.configuration.snowSlowdownStrength": "Stärke",
+  "snowy_weather_2.configuration.snowSlowdownStrength.tooltip": "Wie stark der Spieler beim Stehen in einer Schneeschicht (0.0 bis 1.0) verlangsamt wird, als Anteil der Bewegungsgeschwindigkeit: 0.3 bedeutet 30% langsamer.",
+
+  "snowy_weather_2.configuration.snowSlowdownMinLayers": "Schneetiefe",
+  "snowy_weather_2.configuration.snowSlowdownMinLayers.tooltip": "Mindestanzahl an Schneeschichten (1-8) unter dem Spieler, bevor die Verlangsamung greift: 1 zählt jede Schicht, 4 nur halb hohe und tiefere Schneehaufen."
+}

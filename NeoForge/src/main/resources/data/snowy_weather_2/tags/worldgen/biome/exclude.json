@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:lush_caves",
+    "minecraft:dripstone_caves",
+    "minecraft:deep_dark",
+    { "id": "biomesoplenty:glowing_grotto", "required": false },
+    { "id": "biomesoplenty:spider_nest", "required": false }
+  ]
+}
