@@ -1,0 +1,56 @@
+{
+  "snowy_weather_2.configuration.title": "Snowy Weather 2 设置",
+
+  "snowy_weather_2.configuration.section.weather": "天气",
+  "snowy_weather_2.configuration.section.gameplay": "游戏机制",
+  "snowy_weather_2.configuration.subsection.snow": "雪",
+  "snowy_weather_2.configuration.subsection.ice": "冰",
+
+  "snowy_weather_2.configuration.snowLayers": "积雪层数",
+  "snowy_weather_2.configuration.snowLayers.tooltip": "最大积雪层数（0-8）。0 表示雪完全不会累积。通过原版游戏规则 max_snow_accumulation_height 实现。",
+
+  "snowy_weather_2.configuration.snowBlocks": "雪块",
+  "snowy_weather_2.configuration.snowBlocks.tooltip": "当雪堆达到 8 层时，会被一个实心雪块替换，从而随着时间形成深厚的积雪。仅在积雪层数设置为 8 时生效。",
+
+  "snowy_weather_2.configuration.accumulationSpeed": "堆积速度",
+  "snowy_weather_2.configuration.accumulationSpeed.tooltip": "雪堆积的速度：慢（原版速度）、中（x2）、快（x4）。",
+  "snowy_weather_2.configuration.accumulationSpeed.slow": "慢",
+  "snowy_weather_2.configuration.accumulationSpeed.medium": "中",
+  "snowy_weather_2.configuration.accumulationSpeed.fast": "快",
+
+  "snowy_weather_2.configuration.snowyVegetation": "被雪覆盖的植被",
+  "snowy_weather_2.configuration.snowyVegetation.tooltip": "让植被呈现霜白外观：草方块、树叶、草、蕨类、灌木和落叶看起来像挂满了白霜。关闭时，植物保持原本的颜色。",
+
+  "snowy_weather_2.configuration.temperatureAdjustment": "温度",
+  "snowy_weather_2.configuration.temperatureAdjustment.tooltip": "雪地生物群系的最高温度（-2.0 至 0.14）。#snowy_weather_2:support_biome_in_snow 中比该值更暖的生物群系会被冷却到该值，因此总是下雪而不是下雨，开阔水面也会结冰。需要重启世界才能生效。",
+
+  "snowy_weather_2.configuration.snowyMobVariants": "冬季实体",
+  "snowy_weather_2.configuration.snowyMobVariants.tooltip": "让主世界只出现冬季生物变种：牛、猪和鸡以寒冷变种出现，骷髅变成流浪者，普通僵尸变成霜噬者。只有新生成的生物会被转换，已存档中的生物保持原样。",
+
+  "snowy_weather_2.configuration.freezeWater": "水体结冰",
+  "snowy_weather_2.configuration.freezeWater.tooltip": "让开阔水面冻结成冰。关闭时，水永远不会自行结冰；已有的冰会保留，玩家放置的冰也永远不会融化。",
+
+  "snowy_weather_2.configuration.freezeSpeed": "结冰速度",
+  "snowy_weather_2.configuration.freezeSpeed.tooltip": "开阔水面结冰的速度：慢（原版速度）、中（x2）、快（x4）。仅在启用水体结冰时生效。",
+  "snowy_weather_2.configuration.freezeSpeed.slow": "慢",
+  "snowy_weather_2.configuration.freezeSpeed.medium": "中",
+  "snowy_weather_2.configuration.freezeSpeed.fast": "快",
+
+  "snowy_weather_2.configuration.iceType": "冰的类型",
+  "snowy_weather_2.configuration.iceType.tooltip": "开阔水面结冰时变成的方块：普通冰、浮冰或蓝冰。仅在启用水体结冰时生效。",
+  "snowy_weather_2.configuration.iceType.normal": "普通",
+  "snowy_weather_2.configuration.iceType.packed": "浮冰",
+  "snowy_weather_2.configuration.iceType.blue": "蓝冰",
+
+  "snowy_weather_2.configuration.thundersnow": "雷暴",
+  "snowy_weather_2.configuration.thundersnow.tooltip": "允许在下雪天气出现雷暴：更暗的天空、雷声和闪电。关闭时，雷暴被完全移除，天空保持明亮，世界上不会出现闪电。",
+
+  "snowy_weather_2.configuration.snowSlowdown": "减速",
+  "snowy_weather_2.configuration.snowSlowdown.tooltip": "让玩家在雪层中时减速。默认关闭；减速力度和所需雪深可通过下面两个设置调整。",
+
+  "snowy_weather_2.configuration.snowSlowdownStrength": "减速力度",
+  "snowy_weather_2.configuration.snowSlowdownStrength.tooltip": "玩家站在雪层中时的减速程度（0.0–1.0），占移动速度的比例：0.3 表示慢 30%。",
+
+  "snowy_weather_2.configuration.snowSlowdownMinLayers": "积雪深度",
+  "snowy_weather_2.configuration.snowSlowdownMinLayers.tooltip": "触发减速所需的玩家下方最少积雪层数（1-8）：1 表示每层都算，4 表示只有半深及以上的雪堆才会减速。"
+}

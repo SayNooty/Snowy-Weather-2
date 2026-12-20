@@ -1,0 +1,56 @@
+{
+  "snowy_weather_2.configuration.title": "Config de Snowy Weather 2",
+
+  "snowy_weather_2.configuration.section.weather": "Météo",
+  "snowy_weather_2.configuration.section.gameplay": "Gameplay",
+  "snowy_weather_2.configuration.subsection.snow": "Neige",
+  "snowy_weather_2.configuration.subsection.ice": "Glace",
+
+  "snowy_weather_2.configuration.snowLayers": "Couches de neige",
+  "snowy_weather_2.configuration.snowLayers.tooltip": "Quantité maximale de couches de neige (0-8). 0 signifie que la neige ne s'accumule pas du tout. Appliqué via la règle de jeu vanilla max_snow_accumulation_height.",
+
+  "snowy_weather_2.configuration.snowBlocks": "Blocs de neige",
+  "snowy_weather_2.configuration.snowBlocks.tooltip": "Quand un tas de neige atteint 8 couches, il est remplacé par un bloc de neige solide, si bien qu'une épaisse couverture se forme avec le temps. N'a d'effet que si les couches de neige sont réglées à 8.",
+
+  "snowy_weather_2.configuration.accumulationSpeed": "Accumulation",
+  "snowy_weather_2.configuration.accumulationSpeed.tooltip": "Vitesse d'accumulation de la neige : Lente (rythme vanilla), Moyenne (x2), Rapide (x4).",
+  "snowy_weather_2.configuration.accumulationSpeed.slow": "Lente",
+  "snowy_weather_2.configuration.accumulationSpeed.medium": "Moyenne",
+  "snowy_weather_2.configuration.accumulationSpeed.fast": "Rapide",
+
+  "snowy_weather_2.configuration.snowyVegetation": "Végétation enneigée",
+  "snowy_weather_2.configuration.snowyVegetation.tooltip": "Donner à la végétation un aspect givré blanc : blocs d'herbe, feuilles, herbes, fougères, buissons et feuilles mortes semblent couverts de givre. Désactivé, les plantes gardent leurs couleurs habituelles.",
+
+  "snowy_weather_2.configuration.temperatureAdjustment": "Température",
+  "snowy_weather_2.configuration.temperatureAdjustment.tooltip": "Température maximale des biomes enneigés (-2.0 à 0.14). Les biomes de #snowy_weather_2:support_biome_in_snow plus chauds que cette valeur y sont refroidis, pour qu'il neige toujours au lieu de pleuvoir et que l'eau ouverte gèle. Nécessite un redémarrage du monde.",
+
+  "snowy_weather_2.configuration.snowyMobVariants": "Entités hivernales",
+  "snowy_weather_2.configuration.snowyMobVariants.tooltip": "Limiter le Monde supérieur aux variantes hivernales des créatures : vaches, cochons et poulets apparaissent en variante froide, les squelettes en errants et les zombies ordinaires en Frostbite. Seules les créatures fraîchement apparues sont converties ; celles déjà présentes gardent leur aspect.",
+
+  "snowy_weather_2.configuration.freezeWater": "Geler l'eau",
+  "snowy_weather_2.configuration.freezeWater.tooltip": "Permettre à la surface de l'eau ouverte de geler en glace. Désactivé, l'eau ne gèle jamais d'elle-même ; la glace déjà présente reste et la glace posée par un joueur ne refond jamais.",
+
+  "snowy_weather_2.configuration.freezeSpeed": "Vitesse de congélation",
+  "snowy_weather_2.configuration.freezeSpeed.tooltip": "Vitesse de gel de l'eau ouverte : Lente (rythme vanilla), Moyenne (x2), Rapide (x4). N'a d'effet que si la congélation de l'eau est activée.",
+  "snowy_weather_2.configuration.freezeSpeed.slow": "Lente",
+  "snowy_weather_2.configuration.freezeSpeed.medium": "Moyenne",
+  "snowy_weather_2.configuration.freezeSpeed.fast": "Rapide",
+
+  "snowy_weather_2.configuration.iceType": "Type de glace",
+  "snowy_weather_2.configuration.iceType.tooltip": "Bloc dans lequel la surface de l'eau ouverte se transforme en gelant : glace normale, glace compacte ou glace bleue. N'a d'effet que si la congélation de l'eau est activée.",
+  "snowy_weather_2.configuration.iceType.normal": "Normale",
+  "snowy_weather_2.configuration.iceType.packed": "Compacte",
+  "snowy_weather_2.configuration.iceType.blue": "Bleue",
+
+  "snowy_weather_2.configuration.thundersnow": "Orage",
+  "snowy_weather_2.configuration.thundersnow.tooltip": "Permettre les orages pendant le temps enneigé : ciel plus sombre, tonnerre et éclairs. Désactivé, l'orage est totalement coupé, le ciel reste clair et aucun éclair n'apparaît jamais dans le monde.",
+
+  "snowy_weather_2.configuration.snowSlowdown": "Ralentissement",
+  "snowy_weather_2.configuration.snowSlowdown.tooltip": "Ralentir le joueur tant qu'il se trouve dans une couche de neige. Désactivé par défaut ; l'intensité et la profondeur de neige requise se règlent avec les deux options suivantes.",
+
+  "snowy_weather_2.configuration.snowSlowdownStrength": "Force",
+  "snowy_weather_2.configuration.snowSlowdownStrength.tooltip": "À quel point le joueur est ralenti en restant sur une couche de neige (0.0 à 1.0), comme fraction de la vitesse de déplacement : 0.3 signifie 30% plus lent.",
+
+  "snowy_weather_2.configuration.snowSlowdownMinLayers": "Profondeur de neige",
+  "snowy_weather_2.configuration.snowSlowdownMinLayers.tooltip": "Quantité minimale de couches de neige (1-8) sous le joueur avant que le ralentissement s'applique : 1 compte chaque couche, 4 ne ralentissent que les tas d'une demi-hauteur et plus."
+}

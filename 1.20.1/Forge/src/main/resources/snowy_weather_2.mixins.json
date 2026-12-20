@@ -1,0 +1,17 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "com.snowyweather2.mixin",
+	"compatibilityLevel": "JAVA_17",
+	"refmap": "snowy_weather_2.refmap.json",
+	"mixins": [
+		"ServerLevelAccessor",
+		"WorldGenRegionMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

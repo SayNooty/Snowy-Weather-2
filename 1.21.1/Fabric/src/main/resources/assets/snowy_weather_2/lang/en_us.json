@@ -1,0 +1,56 @@
+{
+  "snowy_weather_2.configuration.title": "Snowy Weather 2 Configs",
+
+  "snowy_weather_2.configuration.section.weather": "Weather",
+  "snowy_weather_2.configuration.section.gameplay": "Gameplay",
+  "snowy_weather_2.configuration.subsection.snow": "Snow",
+  "snowy_weather_2.configuration.subsection.ice": "Ice",
+
+  "snowy_weather_2.configuration.snowLayers": "Snow Layers",
+  "snowy_weather_2.configuration.snowLayers.tooltip": "Maximum snow layering amount (0-8). 0 means snow does not accumulate at all. Applied through the vanilla max_snow_accumulation_height game rule.",
+
+  "snowy_weather_2.configuration.snowBlocks": "Snow Blocks",
+  "snowy_weather_2.configuration.snowBlocks.tooltip": "When a snow pile reaches 8 layers, it is replaced with one solid snow block, so deep snowpacks can build up over time. Has an effect only with the snow layering amount set to 8.",
+
+  "snowy_weather_2.configuration.accumulationSpeed": "Accumulation",
+  "snowy_weather_2.configuration.accumulationSpeed.tooltip": "How fast snow piles up: Slow (vanilla rate), Medium (2x), Fast (4x).",
+  "snowy_weather_2.configuration.accumulationSpeed.slow": "Slow",
+  "snowy_weather_2.configuration.accumulationSpeed.medium": "Medium",
+  "snowy_weather_2.configuration.accumulationSpeed.fast": "Fast",
+
+  "snowy_weather_2.configuration.snowyVegetation": "Snow-Covered Vegetation",
+  "snowy_weather_2.configuration.snowyVegetation.tooltip": "Give the vegetation a frosty white look: grass blocks, leaves, grass, ferns, bushes and fallen leaves look covered in rime. When disabled, the plants keep their usual colours.",
+
+  "snowy_weather_2.configuration.temperatureAdjustment": "Temperature",
+  "snowy_weather_2.configuration.temperatureAdjustment.tooltip": "Maximum temperature of snowy biomes (-2.0 to 0.14). Biomes from #snowy_weather_2:support_biome_in_snow warmer than this are cooled down to it, so snow always falls instead of rain and open water freezes. Requires a world restart to apply.",
+
+  "snowy_weather_2.configuration.snowyMobVariants": "Winter Entities",
+  "snowy_weather_2.configuration.snowyMobVariants.tooltip": "Keep the Overworld to the snowy mob variants: cows, pigs and chickens spawn with their cold variant and skeletons spawn as strays. Only freshly spawned mobs are converted, mobs of an existing save keep their looks.",
+
+  "snowy_weather_2.configuration.freezeWater": "Water Freezing",
+  "snowy_weather_2.configuration.freezeWater.tooltip": "Let the surface of open water freeze into ice. When disabled, water never freezes on its own; ice that already exists stays and ice placed by a player is never melted again.",
+
+  "snowy_weather_2.configuration.freezeSpeed": "Freeze Speed",
+  "snowy_weather_2.configuration.freezeSpeed.tooltip": "How fast open water freezes: Slow (vanilla rate), Medium (2x), Fast (4x). Only has an effect while the freezing of open water is enabled.",
+  "snowy_weather_2.configuration.freezeSpeed.slow": "Slow",
+  "snowy_weather_2.configuration.freezeSpeed.medium": "Medium",
+  "snowy_weather_2.configuration.freezeSpeed.fast": "Fast",
+
+  "snowy_weather_2.configuration.iceType": "Ice Type",
+  "snowy_weather_2.configuration.iceType.tooltip": "Which block the surface of open water turns into when it freezes: Normal ice, Packed ice or Blue ice. Only has an effect while freezing is enabled.",
+  "snowy_weather_2.configuration.iceType.normal": "Normal",
+  "snowy_weather_2.configuration.iceType.packed": "Packed",
+  "snowy_weather_2.configuration.iceType.blue": "Blue",
+
+  "snowy_weather_2.configuration.thundersnow": "Thunderstorm",
+  "snowy_weather_2.configuration.thundersnow.tooltip": "Let thunderstorms happen during snowy weather: a darker sky, thunder and lightning. When disabled, thunder is turned off completely, the sky stays bright and no lightning bolt ever appears in the world.",
+
+  "snowy_weather_2.configuration.snowSlowdown": "Slowdown",
+  "snowy_weather_2.configuration.snowSlowdown.tooltip": "Slow the player down while they stand inside a snow layer. Disabled by default; the strength and the required snow depth are tuned with the two settings below.",
+
+  "snowy_weather_2.configuration.snowSlowdownStrength": "Slowdown Strength",
+  "snowy_weather_2.configuration.snowSlowdownStrength.tooltip": "How strongly the player is slowed down while standing in a snow layer (0.0 to 1.0), as a fraction of the movement speed: 0.3 means 30% slower.",
+
+  "snowy_weather_2.configuration.snowSlowdownMinLayers": "Snow Depth",
+  "snowy_weather_2.configuration.snowSlowdownMinLayers.tooltip": "Minimum amount of snow layers (1-8) under the player before the slowdown applies: 1 means every snow layer counts, 4 means only half deep snow and deeper slows you down."
+}

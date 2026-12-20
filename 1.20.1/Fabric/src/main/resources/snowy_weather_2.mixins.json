@@ -1,0 +1,19 @@
+{
+	"required": true,
+	"package": "com.snowyweather2.mixin",
+	"compatibilityLevel": "JAVA_17",
+	"mixins": [
+		"BlockItemMixin",
+		"MinecraftServerAccessor",
+		"PersistentEntitySectionManagerMixin",
+		"ServerLevelAccessor",
+		"ServerLevelMixin",
+		"WorldGenRegionMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

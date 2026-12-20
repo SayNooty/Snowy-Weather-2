@@ -1,0 +1,5 @@
+{
+  "type": "snowy_weather_2:snowy_climate",
+  "biomes": "#snowy_weather_2:support_biome_in_snow",
+  "exclude": "#snowy_weather_2:exclude"
+}
