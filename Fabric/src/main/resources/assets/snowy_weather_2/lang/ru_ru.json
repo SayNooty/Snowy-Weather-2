@@ -1,0 +1,56 @@
+{
+  "snowy_weather_2.configuration.title": "Настройки Snowy Weather 2",
+
+  "snowy_weather_2.configuration.section.weather": "Погодные условия",
+  "snowy_weather_2.configuration.section.gameplay": "Игровые механики",
+  "snowy_weather_2.configuration.subsection.snow": "Снег",
+  "snowy_weather_2.configuration.subsection.ice": "Лёд",
+
+  "snowy_weather_2.configuration.snowLayers": "Слои снега",
+  "snowy_weather_2.configuration.snowLayers.tooltip": "Максимальное количество слоёв снега (0-8). 0 — снег вообще не накапливается. Реализуется через игровое правило vanilla max_snow_accumulation_height.",
+
+  "snowy_weather_2.configuration.snowBlocks": "Снежные блоки",
+  "snowy_weather_2.configuration.snowBlocks.tooltip": "Когда снежная куча достигает 8 слоёв, она заменяется одним блоком снега, поэтому со временем образуется глубокий снежный покров. Работает только при количестве слоёв, равном 8.",
+
+  "snowy_weather_2.configuration.accumulationSpeed": "Накопление",
+  "snowy_weather_2.configuration.accumulationSpeed.tooltip": "Как быстро накапливается снег: Медленно (как в vanilla), Средне (x2), Быстро (x4).",
+  "snowy_weather_2.configuration.accumulationSpeed.slow": "Медленно",
+  "snowy_weather_2.configuration.accumulationSpeed.medium": "Средне",
+  "snowy_weather_2.configuration.accumulationSpeed.fast": "Быстро",
+
+  "snowy_weather_2.configuration.snowyVegetation": "Заснеженная растительность",
+  "snowy_weather_2.configuration.snowyVegetation.tooltip": "Придать растительности морозный белый оттенок: дёрн, листва, трава, папоротники, кусты и сухие опавшие листья выглядят подёрнутыми инеем. Если выключено — растения сохраняют обычные цвета.",
+
+  "snowy_weather_2.configuration.temperatureAdjustment": "Температура",
+  "snowy_weather_2.configuration.temperatureAdjustment.tooltip": "Максимальная температура заснеженных биомов (-2.0 до 0.14). Биомы из #snowy_weather_2:support_biome_in_snow, более тёплые, чем это значение, охлаждаются до него, поэтому всегда идёт снег вместо дождя, а открытая вода замерзает. Для применения требуется перезагрузка мира.",
+
+  "snowy_weather_2.configuration.snowyMobVariants": "Зимние сущности",
+  "snowy_weather_2.configuration.snowyMobVariants.tooltip": "Оставить в Верхнем мире только зимние варианты мобов: коровы, свиньи и куры появляются в холодном варианте, а скелеты — в виде странников. Преобразуются только вновь появившиеся мобы, существующие мобы из сохранения сохраняют свой вид.",
+
+  "snowy_weather_2.configuration.freezeWater": "Замораживание воды",
+  "snowy_weather_2.configuration.freezeWater.tooltip": "Позволять поверхности открытой воды замерзать в лёд. Если выключено — вода сама по себе не замерзает; уже существующий лёд остаётся, а лёд, поставленный игроком, никогда не тает.",
+
+  "snowy_weather_2.configuration.freezeSpeed": "Скорость льда",
+  "snowy_weather_2.configuration.freezeSpeed.tooltip": "Как быстро замерзает открытая вода: Медленно (как в vanilla), Средне (x2), Быстро (x4). Работает только при включённом замерзании воды.",
+  "snowy_weather_2.configuration.freezeSpeed.slow": "Медленно",
+  "snowy_weather_2.configuration.freezeSpeed.medium": "Средне",
+  "snowy_weather_2.configuration.freezeSpeed.fast": "Быстро",
+
+  "snowy_weather_2.configuration.iceType": "Вид льда",
+  "snowy_weather_2.configuration.iceType.tooltip": "В какой блок превращается поверхность открытой воды при заморозке: Обычный лёд, Плотный лёд или Синий лёд. Работает только при включённом замерзании воды.",
+  "snowy_weather_2.configuration.iceType.normal": "Обычный",
+  "snowy_weather_2.configuration.iceType.packed": "Плотный",
+  "snowy_weather_2.configuration.iceType.blue": "Синий",
+
+  "snowy_weather_2.configuration.thundersnow": "Гроза",
+  "snowy_weather_2.configuration.thundersnow.tooltip": "Позволять грозы во время снежной погоды: тёмное небо, гром и молнии. Если выключено — гроза отключается полностью, небо остаётся светлым, а молнии не появляются в мире.",
+
+  "snowy_weather_2.configuration.snowSlowdown": "Замедление",
+  "snowy_weather_2.configuration.snowSlowdown.tooltip": "Замедлять игрока, пока он стоит в слое снега. По умолчанию выключено; сила замедления и требуемая глубина снега настраиваются следующими двумя настройками.",
+
+  "snowy_weather_2.configuration.snowSlowdownStrength": "Сила замедления",
+  "snowy_weather_2.configuration.snowSlowdownStrength.tooltip": "Насколько сильно игрок замедляется, стоя в слое снега (0.0–1.0), в долях от скорости движения: 0.3 — медленнее на 30%.",
+
+  "snowy_weather_2.configuration.snowSlowdownMinLayers": "Глубина снега",
+  "snowy_weather_2.configuration.snowSlowdownMinLayers.tooltip": "Минимальное количество слоёв снега (1-8) под игроком, после которого начинается замедление: 1 — учитывается каждый слой снега, 4 — замедляют только сугробы от половины и глубже."
+}

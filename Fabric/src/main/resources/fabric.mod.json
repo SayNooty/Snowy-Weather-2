@@ -1,0 +1,45 @@
+{
+	"schemaVersion": 1,
+	"id": "snowy_weather_2",
+	"version": "${version}",
+	"name": "Snowy Weather 2",
+	"description": "The mod changes the old familiar weather to snowy weather. In all biomes of the overworld, it only snows, and the water freezes and turns into ice. The mod is a continuation of the first part of Snowy Weather, which is made on the datapack structure, and the second part is already a full-fledged mod.",
+	"authors": [
+		"SayNooty"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/project/snowy-weather-2",
+		"sources": "https://github.com/SayNooty/Snowy-Weather-2",
+		"issues": "https://github.com/SayNooty/Snowy-Weather-2/issues"
+	},
+	"license": "All Rights Reserved",
+	"icon": "pack.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.snowyweather2.SnowyWeather2"
+		],
+		"client": [
+			"com.snowyweather2.client.SnowyWeather2Client"
+		],
+		"modmenu": [
+			"com.snowyweather2.client.SnowyWeather2ModMenu"
+		]
+	},
+	"mixins": [
+		"snowy_weather_2.mixins.json",
+		{
+			"config": "snowy_weather_2.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"suggests": {
+		"modmenu": "*"
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
