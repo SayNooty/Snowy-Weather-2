@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "com.snowyweather2.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"AtmosphericFogEnvironmentMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

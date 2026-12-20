@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "com.snowyweather2.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"WorldGenRegionMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
