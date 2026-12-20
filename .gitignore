@@ -1,0 +1,38 @@
+# ---- Build output & caches (all ports) ----
+build/
+.gradle/
+out/
+classes/
+bin/
+
+# ---- Runtime / test worlds & configs ----
+run/
+runs/
+*.launch
+
+# ---- IDE ----
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+.springBeans
+.sts4-cache
+
+# ---- Logs & crash reports ----
+*.log
+hs_err_*.log
+replay_*.log
+*.hprof
+*.jfr
+
+# ---- OS ----
+Thumbs.db
+.DS_Store
+
+# ---- Misc ----
+repo/
