@@ -1,0 +1,19 @@
+{
+	"required": true,
+	"package": "com.snowyweather2.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"ServerLevelAccessor",
+		"WorldGenRegionMixin"
+	],
+	"client": [
+		"BlockColorsMixin",
+		"FogRendererMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
