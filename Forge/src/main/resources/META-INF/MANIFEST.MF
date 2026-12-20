@@ -1,0 +1,3 @@
+Manifest-Version: 1.0
+MixinConfigs: snowy_weather_2.mixins.json,snowy_weather_2.client.mixins.json
+
